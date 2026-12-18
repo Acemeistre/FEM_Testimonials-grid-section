@@ -1,0 +1,30 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    /*colors*/
+    --color-black: #121212;
+    --color-dark-blue: #19202D;
+    --color-white: #FFFFFF;
+    --color-grey-100: #E7EAEE;
+    --color-grey-200: #CFCFCF;
+    --color-grey-400: #676D7E;
+    --color-grey-500: #48556A;
+    --color-purple-50: #EDE4FF;
+    --color-purple-300: #A775F1;
+    --color-purple-500: #733FC8;
+
+    /*spacing*/
+    --spacing-50: .25rem;
+    --spacing-100: .5rem;
+    --spacing-200: 1rem;
+    --spacing-300: 1.5rem;
+    --spacing-400: 2rem;
+    --spacing-500: 2.5rem;
+
+    /*font-sizes*/
+    --font-large: 1.25rem;
+    --font-small: .8rem;
+    --font-tiny: .7rem;
+}
