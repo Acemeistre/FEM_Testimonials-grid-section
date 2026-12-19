@@ -31,7 +31,7 @@
 
 body {
     font-family: "Barlow Semi Condensed", sans-serif;
-    background-color: var(--color-white);
+    background-color: var(--color-grey-100);
     min-height: 100vh;
     margin: 0;
 }
@@ -52,8 +52,38 @@ main {
   border: 0;
 }
 
+.author {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    padding: var(--spacing-400) var(--spacing-400) var(--spacing-200) var(--spacing-400);
+    gap: 0 var(--spacing-200);
+    align-items: center;
+}
+
+.author img {
+    border-radius: 50%;
+    width: var(--spacing-400);
+    grid-row: span 2;
+}
+
+.name {
+    margin: 0;
+    grid-column-start: 2;
+    grid-row-start: 1;
+    grid-row-end: 2;
+    font-size: var(--font-small);
+}
+
+.status {
+    margin: 0;
+    grid-column-start: 2;
+    grid-row-start: 2;
+    grid-row-end: 3;
+    font-size: var(--font-tiny);
+}
+
 blockquote {
-    margin: var(--spacing-400);
+    margin: 0 var(--spacing-400) var(--spacing-400) var(--spacing-400);
 }
 
 .testimonials {
@@ -65,19 +95,40 @@ blockquote {
 
 .testimonial {
     border-radius: var(--spacing-200);
-    
-    margin: 0;
+    margin: var(--spacing-200) var(--spacing-400);
+}
+
+.testimonial blockquote h2 {
+    font-size: var(--font-large);
+    font-weight: 500;
+    margin: 0
+}
+
+.testimonial blockquote p {
+    line-height: 1.25rem;
+    font-size: var(--font-small);
 }
 
 .testimonial:nth-child(1) {
     background-color: var(--color-purple-500);
-    color: white;
 }
 
-.author {
-    display: grid;
+.testimonial:nth-child(1) .name, h2 {
+    color: var(--color-white);
 }
 
-.author img {
-    border-radius: 50%;
+.testimonial:nth-child(1) .status, p {
+    color: var(--color-purple-50);
+}
+
+.testimonial:nth-child(2) {
+    background-color: var(--color-grey-500);
+}
+
+.testimonial:nth-child(2) .name, h2 {
+    color: var(--color-white);
+}
+
+.testimonial:nth-child(2) .status, p {
+    color: var(--color-grey-100);
 }
