@@ -68,17 +68,11 @@ main {
 
 .name {
     margin: 0;
-    grid-column-start: 2;
-    grid-row-start: 1;
-    grid-row-end: 2;
     font-size: var(--font-small);
 }
 
 .status {
     margin: 0;
-    grid-column-start: 2;
-    grid-row-start: 2;
-    grid-row-end: 3;
     font-size: var(--font-tiny);
 }
 
@@ -91,33 +85,47 @@ blockquote {
     flex-direction: column;
     align-items: center;
     padding: 0;
+    gap: var(--spacing-400);
 }
 
 .testimonial {
     border-radius: var(--spacing-200);
-    margin: var(--spacing-200) var(--spacing-400);
+    margin: 0 var(--spacing-400);
+}
+
+.testimonial .name {
+    font-weight: 500;
 }
 
 .testimonial blockquote h2 {
     font-size: var(--font-large);
-    font-weight: 500;
+    font-weight: 600;
     margin: 0
 }
 
 .testimonial blockquote p {
     line-height: 1.25rem;
     font-size: var(--font-small);
+    font-weight: 500;
+}
+
+.testimonial:nth-child(1) img {
+    border: 2px solid var(--color-purple-300);
+}
+
+.testimonial:nth-child(4) img {
+    border: 2px solid var(--color-purple-500);
 }
 
 .testimonial:nth-child(1) {
     background-color: var(--color-purple-500);
 }
 
-.testimonial:nth-child(1) .name, h2 {
+.testimonial:nth-child(1) :is(.name, h2) {
     color: var(--color-white);
 }
 
-.testimonial:nth-child(1) .status, p {
+.testimonial:nth-child(1) :is(.status, p) {
     color: var(--color-purple-50);
 }
 
@@ -125,10 +133,54 @@ blockquote {
     background-color: var(--color-grey-500);
 }
 
-.testimonial:nth-child(2) .name, h2 {
+.testimonial:nth-child(2) :is(.name, h2) {
     color: var(--color-white);
 }
 
-.testimonial:nth-child(2) .status, p {
+.testimonial:nth-child(2) :is(.status, p) {
     color: var(--color-grey-100);
+}
+
+.testimonial:nth-child(3) {
+    background-color: var(--color-white);
+}
+
+.testimonial:nth-child(3) :is(.name, h2) {
+    color: var(--color-grey-500);
+}
+
+.testimonial:nth-child(3) :is(.status, p) {
+    color: var(--color-grey-400);
+}
+
+.testimonial:nth-child(4) {
+    background-color: var(--color-dark-blue);
+}
+
+.testimonial:nth-child(4) :is(.name, .status) {
+    color: var(--color-white);
+}
+
+.testimonial:nth-child(4) h2 {
+    color: var(--color-grey-200);
+}
+
+.testimonial:nth-child(4) p {
+    color: var(--color-grey-100);
+}
+
+.testimonial:nth-child(5) {
+    background-color: var(--color-white);
+}
+
+.testimonial:nth-child(5) :is(.name, h2) {
+    color: var(--color-grey-500);
+}
+
+.testimonial:nth-child(5) .status {
+    color: var(--color-grey-200);
+}
+
+.testimonial:nth-child(5) p {
+    color: var(--color-grey-400);
 }
