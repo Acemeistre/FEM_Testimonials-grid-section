@@ -97,6 +97,11 @@ blockquote {
     font-weight: 500;
 }
 
+.testimonial blockquote {
+    margin: 0;
+    padding: 0 var(--spacing-400) var(--spacing-200) var(--spacing-400)
+}
+
 .testimonial blockquote h2 {
     font-size: var(--font-large);
     font-weight: 600;
@@ -190,7 +195,6 @@ blockquote {
     .testimonials {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
-        min-height: 100vh;
         align-items: stretch;
     }
 
@@ -224,11 +228,16 @@ blockquote {
 }
 
 @media (min-width: 1024px) {
-    .testimonials {
-        grid-template-columns: 25% 25% 25% 25%;
-        grid-template-rows: 50% 50%;
-        align-items: center;
+    body {
+        display: grid; 
+        place-items: center; 
     }
+
+    .testimonials {
+        grid-template-columns: repeat(4, 1fr);
+        max-width: 70rem;
+    }
+
     .testimonial:nth-child(1) {
         grid-column-start: 1;
         grid-column-end: 3;
