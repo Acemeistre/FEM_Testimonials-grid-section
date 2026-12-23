@@ -20,6 +20,9 @@ This is a solution to the [Testimonials grid section challenge on Frontend Mento
 
 ## Overview
 
+A responsive testimonials grid built with semantic HTML5 and a mobile-first CSS approach, scaling from a single-column Flexbox stack on mobile to a 2-column tablet grid and an asymmetric 4-column desktop layout using CSS Grid.
+
+
 ### The challenge
 
 Users should be able to:
@@ -66,7 +69,7 @@ Users should be able to:
 - Joining team coding projects (like Chingu or Frontend Mentor study groups) to practice Git branching, pull requests, and working alongside other developers.
 
 ### Useful resources
-- [W3Schools](https://www.w3schools.com) - Quick syntax reference for icon CSS pseudo-classes like `:is()`, and `:nth-child()`.
+- [W3Schools](https://www.w3schools.com) - Quick syntax reference for CSS pseudo-classes like `:is()`, and `:nth-child()`.
 - [CSS-Tricks](https://css-tricks.com) - Helpful visual guide for building and aligning responsive layouts with Flexbox and CSS Grid.
 
 
